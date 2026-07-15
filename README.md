@@ -135,7 +135,7 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal And
 
 Gunakan akun berikut untuk login dan menguji fitur dashboard penulis:
 
-- **Email**: `budi@example.com`
-- **Password**: `password`
+- **Email**: `admin@gmail.com`
+- **Password**: `12345678`
 
 *(Catatan: Akun ini dibuat otomatis saat Anda menjalankan seeder).*
